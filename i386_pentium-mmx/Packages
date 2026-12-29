@@ -1,0 +1,17 @@
+Package: tailscale
+Version: 1.106.7-r1
+Depends: libc, ca-bundle, kmod-tun
+Provides: tailscaled
+License: BSD-3-Clause
+Section: net
+URL: https://github.com/GuNanOvO/openwrt-tailscale
+CPE-ID: cpe:/a:tailscale:tailscale
+Architecture: i386_pentium-mmx
+Installed-Size: 4669440
+Filename: tailscale-1.106.7-r1.ipk
+Size: 4651796
+SHA256sum: 0bcce69b11a6b65b12b416644d3998e5eb94ff52c6f74c3b20c3ad80afcb4097
+Description:  An ultra-minimal Tailscale build for low-memory OpenWrt devices.
+ It creates a secure network between your servers, computers,
+ and cloud instances. Even when separated by firewalls or subnets.
+
